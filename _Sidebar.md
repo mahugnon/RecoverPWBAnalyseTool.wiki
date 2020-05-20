@@ -1,7 +1,4 @@
 ## Content
-
-***
-
 * Introduction
 * Browsers architecture
 * Model Browser
